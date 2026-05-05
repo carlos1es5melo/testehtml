@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: whitesmoke;
+    color: rgb(70, 70, 70);
+}
+
+header{
+    background-color: gray;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 16px;
+    color: rgb(226, 226, 226);
+}
+
+nav {
+    background-color: rgb(59, 59, 59);
+    text-align: center;
+    padding: 12px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+    font-size: 15px;
+}
+
+nav a:hover{
+    color: red;
+}
+
+main{
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section{
+    background-color: white;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+section h2{
+    font-size: 24px;
+    color: rgb(34, 34, 34);
+    margin-bottom: 15px;
+    border-bottom: 2px solid red;
+    padding-bottom: 8px;
+
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+ul li{
+    background-color: rgb(230, 230, 230);
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.botao{
+    display: inline-block;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.botao:hover{
+    background-color: greenyellow;
+}
+
+footer{
+    background-color: gray;
+    color: whitesmoke;
+    padding: 20px;
+    font-size: 14px;
+    text-align: center;
+}
